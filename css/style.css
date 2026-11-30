@@ -172,7 +172,9 @@ section {
   justify-content: center;
   align-items: center;
   min-height: 100vh;
-  background: #000;
+  background: url('../img/section-f.webp') center/cover no-repeat;
+  text-transform: none;
+ 
 }
 
 .wrapper {
